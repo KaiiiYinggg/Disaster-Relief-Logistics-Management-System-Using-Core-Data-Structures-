@@ -1,0 +1,10 @@
+ABC1121,Busy,E02
+JDK8205,Available,
+JSG7192,Available,
+OSL1375,Available,
+MDH0193,Available,
+DNF2845,Available,
+ALQ201,Available,
+WUY7370,Available,
+AJS9915,Available,
+VLT9171,Available,

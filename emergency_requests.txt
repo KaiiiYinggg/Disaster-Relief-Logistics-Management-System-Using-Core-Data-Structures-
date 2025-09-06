@@ -1,0 +1,10 @@
+E10,JAPAN,Medical,1,Medical,1,1,Pending
+E09,JAPAN,Medical,1,Medical,1,1,Pending
+E08,JAPAN,Medical,1,Medical,1,1,Pending
+E07,JAPAN,Medical,1,Medical,1,1,Resolved
+E06,JAPAN,Medical,1,Medical,1,1,Resolved
+E05,JAPAN,Medical,1,Medical,1,1,Resolved
+E04,JAPAN,Medical,1,Medical,1,1,Resolved
+E03,JAPAN,Medical,6,Medical,2,1,Resolved
+E02,JAPAN,Medical,1,Medical,1,1,Approved
+E01,JAPAN,Medical,1,Medical,1,1,Pending

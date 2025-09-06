@@ -1,0 +1,10 @@
+BOX01,Medical,100
+BOX02,BasicNeeds,100
+BOX03,Tools,100
+BOX04,Building Materials,100
+BOX05,Medical,1000
+BOX06,BasicNeeds,1000
+BOX07,Tools,1000
+BOX08,Building Materials,1000
+BOX09,Tools,100
+BOX10,Building Materials,1200
